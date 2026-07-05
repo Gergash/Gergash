@@ -175,7 +175,82 @@ window.GSE_I18N = {
     'certs.docker': 'Docker',
     'certs.spark': 'Apache Spark',
     'certs.platzi': 'Platzi',
-    'certs.sena': 'SENA'
+    'certs.sena': 'SENA',
+
+    /* Narrative experience (scene-based redesign) */
+    'x.nav.work': 'Work',
+    'x.nav.method': 'Method',
+    'x.nav.about': 'About',
+    'x.nav.contact': 'Contact',
+    'x.nav.cta': "Let's talk",
+
+    'x.hero.kicker': 'AI & Automation Engineer',
+    'x.hero.h1a': 'Documents in.',
+    'x.hero.h1b': 'Answers out.',
+    'x.hero.sub': 'I build document AI (RAG) systems that run in production — turning manual work into automatic answers.',
+    'x.hero.visual': 'Portfolio in action',
+    'x.hero.scroll': 'Scroll',
+
+    'x.problem.kicker': 'The problem',
+    'x.problem.h2': "Your company's knowledge is trapped in files nobody can search.",
+    'x.problem.p1': 'Hours lost reading PDFs.',
+    'x.problem.p2': 'Answers buried in inboxes.',
+    'x.problem.p3': 'Support that stops at 6 pm.',
+
+    'x.thesis.h2': 'I turn that archive into a system that answers on its own.',
+    'x.thesis.p': 'RAG, orchestration and automation — running in production, not in slides.',
+
+    'x.case1.kicker': 'Case 01 — Document AI',
+    'x.case1.title': 'OCR + semantic search (RAG)',
+    'x.case.s1.h': 'The problem',
+    'x.case.s2.h': 'The build',
+    'x.case.s3.h': 'The result',
+    'x.case1.s1.p': 'Hundreds of contracts and scans. Finding one fact took hours of manual reading.',
+    'x.case1.s2.p': 'OCR cleans the text. Embeddings index it in Qdrant. An LLM answers with citations.',
+    'x.case1.s3.p': 'From hours to seconds. Natural-language queries, all day, over the full archive.',
+    'x.case1.m1.label': 'less search time*',
+    'x.case1.m2.value': '24/7',
+    'x.case1.m2.label': 'availability',
+
+    'x.case2.kicker': 'Case 02 — Support automation',
+    'x.case2.title': 'n8n + Chatwoot orchestration',
+    'x.case2.s1.p': '100% manual support: slow replies, saturated agents, nothing after hours.',
+    'x.case2.s2.p': 'n8n routes each message. An AI agent with RAG answers; humans get only the hard cases.',
+    'x.case2.s3.p': 'Most questions never reach a person. First response in under a minute, any hour.',
+    'x.case2.m1.label': 'resolved without humans*',
+    'x.case2.m2.value': '<1 min',
+    'x.case2.m2.label': 'first response',
+
+    'x.method.kicker': 'Method',
+    'x.method.h2': 'One problem. One pipeline. Measurable output.',
+    'x.method.p': 'I structure work with CRISP-DM and medallion architecture when volume demands it.',
+    'x.method.1.h': 'Understand',
+    'x.method.1.p': 'Map the process, the data sources, the real question.',
+    'x.method.2.h': 'Architect',
+    'x.method.2.p': 'Reliable capture first; scaled analytics after.',
+    'x.method.3.h': 'Build',
+    'x.method.3.p': 'Models, agents and RAG aligned to the problem.',
+    'x.method.4.h': 'Automate',
+    'x.method.4.p': 'Reports and workflows that run without you.',
+
+    'x.stack.kicker': 'Stack',
+    'x.stack.h2': 'Tools follow the problem.',
+
+    'x.work.kicker': 'More work',
+    'x.work.h2': 'Applied builds and lab notebooks.',
+    'x.work.open': 'Open',
+    'x.work.lab.title': 'Lab notebooks',
+
+    'x.about.kicker': 'About',
+    'x.about.h2': "I'm Geronimo Saldaña Espinal.",
+    'x.about.p': 'Data analytics engineer in training (U. de Manizales, 2026). Two years building pipelines, dashboards and automations for real businesses.',
+    'x.about.visualCaption': 'Real projects, classes and execution context.',
+    'x.about.t1': 'Software fundamentals — Platzi',
+    'x.about.t2': 'Software programming technician — SENA',
+    'x.about.t3': 'Data analytics engineering — U. de Manizales',
+
+    'x.convert.h2': 'Ready to stop reading PDFs?',
+    'x.convert.p': 'One conversation to scope the problem, the stack and a realistic timeline.'
   },
   es: {
     'nav.home': 'Inicio',
@@ -352,7 +427,82 @@ window.GSE_I18N = {
     'certs.docker': 'Docker',
     'certs.spark': 'Apache Spark',
     'certs.platzi': 'Platzi',
-    'certs.sena': 'SENA'
+    'certs.sena': 'SENA',
+
+    /* Narrative experience (scene-based redesign) */
+    'x.nav.work': 'Trabajo',
+    'x.nav.method': 'Método',
+    'x.nav.about': 'Sobre mí',
+    'x.nav.contact': 'Contacto',
+    'x.nav.cta': 'Hablemos',
+
+    'x.hero.kicker': 'AI & Automation Engineer',
+    'x.hero.h1a': 'Entran documentos.',
+    'x.hero.h1b': 'Salen respuestas.',
+    'x.hero.sub': 'Construyo sistemas de IA documental (RAG) en producción: convierto trabajo manual en respuestas automáticas.',
+    'x.hero.visual': 'Portafolio en acción',
+    'x.hero.scroll': 'Desliza',
+
+    'x.problem.kicker': 'El problema',
+    'x.problem.h2': 'El conocimiento de tu empresa está atrapado en archivos que nadie puede buscar.',
+    'x.problem.p1': 'Horas perdidas leyendo PDFs.',
+    'x.problem.p2': 'Respuestas enterradas en correos.',
+    'x.problem.p3': 'Atención que se detiene a las 6 pm.',
+
+    'x.thesis.h2': 'Convierto ese archivo en un sistema que responde solo.',
+    'x.thesis.p': 'RAG, orquestación y automatización — operando en producción, no en diapositivas.',
+
+    'x.case1.kicker': 'Caso 01 — IA documental',
+    'x.case1.title': 'OCR + búsqueda semántica (RAG)',
+    'x.case.s1.h': 'El problema',
+    'x.case.s2.h': 'La construcción',
+    'x.case.s3.h': 'El resultado',
+    'x.case1.s1.p': 'Cientos de contratos y escaneos. Encontrar un dato tomaba horas de lectura manual.',
+    'x.case1.s2.p': 'OCR limpia el texto. Embeddings lo indexan en Qdrant. Un LLM responde con citas.',
+    'x.case1.s3.p': 'De horas a segundos. Consultas en lenguaje natural, todo el día, sobre el archivo completo.',
+    'x.case1.m1.label': 'menos tiempo de búsqueda*',
+    'x.case1.m2.value': '24/7',
+    'x.case1.m2.label': 'disponibilidad',
+
+    'x.case2.kicker': 'Caso 02 — Automatización de atención',
+    'x.case2.title': 'Orquestación n8n + Chatwoot',
+    'x.case2.s1.p': 'Atención 100% manual: respuestas lentas, agentes saturados, nada fuera de horario.',
+    'x.case2.s2.p': 'n8n enruta cada mensaje. Un agente de IA con RAG responde; a humanos solo llegan los casos difíciles.',
+    'x.case2.s3.p': 'La mayoría de preguntas nunca llega a una persona. Primera respuesta en menos de un minuto, a cualquier hora.',
+    'x.case2.m1.label': 'resueltas sin humanos*',
+    'x.case2.m2.value': '<1 min',
+    'x.case2.m2.label': 'primera respuesta',
+
+    'x.method.kicker': 'Método',
+    'x.method.h2': 'Un problema. Un pipeline. Resultados medibles.',
+    'x.method.p': 'Estructuro el trabajo con CRISP-DM y arquitectura medallion cuando el volumen lo exige.',
+    'x.method.1.h': 'Entender',
+    'x.method.1.p': 'Mapear el proceso, las fuentes y la pregunta real.',
+    'x.method.2.h': 'Diseñar',
+    'x.method.2.p': 'Primero captura confiable; después analítica a escala.',
+    'x.method.3.h': 'Construir',
+    'x.method.3.p': 'Modelos, agentes y RAG alineados al problema.',
+    'x.method.4.h': 'Automatizar',
+    'x.method.4.p': 'Reportes y flujos que corren sin ti.',
+
+    'x.stack.kicker': 'Stack',
+    'x.stack.h2': 'Las herramientas siguen al problema.',
+
+    'x.work.kicker': 'Más trabajo',
+    'x.work.h2': 'Construcciones aplicadas y notebooks de laboratorio.',
+    'x.work.open': 'Abrir',
+    'x.work.lab.title': 'Notebooks de laboratorio',
+
+    'x.about.kicker': 'Sobre mí',
+    'x.about.h2': 'Soy Geronimo Saldaña Espinal.',
+    'x.about.p': 'Ingeniero en analítica de datos en formación (U. de Manizales, 2026). Dos años construyendo pipelines, dashboards y automatizaciones para negocios reales.',
+    'x.about.visualCaption': 'Proyectos reales, clases y contexto de ejecución.',
+    'x.about.t1': 'Fundamentos de software — Platzi',
+    'x.about.t2': 'Técnico en programación — SENA',
+    'x.about.t3': 'Ingeniería en analítica de datos — U. de Manizales',
+
+    'x.convert.h2': '¿Listo para dejar de leer PDFs?',
+    'x.convert.p': 'Una conversación para dimensionar el problema, el stack y un cronograma realista.'
   }
 };
 

@@ -1,0 +1,1466 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Geronimo Saldaña | AI & Automation Engineer</title>
+
+    <meta name="description" content="I build production document AI (RAG) and workflow automation with n8n and LLMs — turning manual document work into fast, searchable answers.">
+    <meta name="author" content="Geronimo Saldaña Espinal">
+    <meta name="keywords" content="AI Engineer, Automation Engineer, n8n, RAG, LLM, Data Science, Power BI, Python">
+    <meta property="og:title" content="Geronimo Saldaña | AI & Automation Engineer" />
+    <meta property="og:description" content="Production document AI (RAG) and workflow automation — n8n, LLMs, and data systems that ship." />
+    <meta property="og:image" content="assets/img/logo_GSE_sin_fondo.png" />
+    <meta property="og:url" content="https://gergash.github.io/Gergash/" />
+    <!-- Mobile Specific Metas
+    ================================================== -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Varela" rel="stylesheet">
+    
+    <!-- Favicon
+    ================================================== -->
+    <link rel="apple-touch-icon" sizes="144x144" href="assets/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+    <link rel="icon" sizes="16x16" href="assets/img/favicon.ico">
+    <link rel="manifest" href="assets/img/manifest.json">
+    <link rel="mask-icon" href="assets/img/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Stylesheets
+    ================================================== -->
+    <!-- Bootstrap core CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!-- Estilos de Jupyter -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jupyter-notebook/7.0.0/style/style.min.css">
+
+    <!-- Font Awesome core CSS -->
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+     <!-- ✅ Librería ECharts -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <!-- ✅ jQuery (para usar $.get) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body class="lang-en">
+    <!-- Header -->
+    <header id="masthead" class="site-header">
+        <nav id="primary-navigation" class="site-navigation" data-spy="affix">
+            <div class="container">
+                <div class="navbar-header page-scroll">
+
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#portfolio-perfect-collapse" aria-expanded="false" >
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    
+                    <!-- Name -->
+                    <div class="page-scroll site-logo">
+                        <a href="#top" class="site-logo__link" data-i18n-aria="nav.logoAria" aria-label="Go to top — Geronimo Saldaña">
+                          <img
+                            class="site-logo__img"
+                            src="assets/img/vinoculares_sin_fondo.png"
+                            alt="Geronimo Saldaña — AI & Automation Engineer">
+                          <span class="sr-only">Geronimo Saldaña</span>
+                        </a>
+                      </div>
+
+                </div><!-- /.navbar-header -->
+
+                <div class="main-menu collapse navbar-collapse" id="portfolio-perfect-collapse">
+
+                    <!-- Navigation -->
+                    <ul class="nav navbar-nav navbar-right">
+
+                        <li class="page-scroll"><a href="#top" data-i18n="nav.home">Home</a></li>
+                        <li class="page-scroll"><a href="#about" data-i18n="nav.about">About</a></li>
+                        <li class="page-scroll"><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li class="page-scroll"><a href="#cases" data-i18n="nav.cases">Cases</a></li>
+                        <li class="page-scroll"><a href="#history" data-i18n="nav.education">Education</a></li>
+                        <li class="page-scroll"><a href="#works" data-i18n="nav.applied">Applied</a></li>
+                        <li class="page-scroll"><a href="#lab" data-i18n="nav.lab">Lab</a></li>
+                        <li class="page-scroll"><a href="#stack">Stack</a></li>
+                        <li class="page-scroll"><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                        <li class="lang-toggle" role="group" aria-label="Language">
+                            <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+                            <span class="lang-divider" aria-hidden="true">|</span>
+                            <button type="button" class="lang-btn" data-lang="es">ES</button>
+                        </li>
+                        
+                    </ul><!-- /.navbar-nav -->
+
+                </div><!-- /.navbar-collapse -->
+            </div>
+        </nav><!-- /.primary-navigation -->
+    </header><!-- /#header -->
+     <!-- End Header -->
+
+    <!-- Hero Section, Background Image change in css -->
+    <div id="top" class="hero background-overlay">
+    
+        <!-- Name & Description -->
+        <div class="hero-content">
+            <h1 data-reveal data-i18n="hero.h1">I'm Geronimo Saldaña Espinal</h1>
+            <p class="hero-job" data-reveal="down"><span>AI &amp; Automation Engineer</span></p>
+            <p class="hero-job-desc" data-reveal="down" data-i18n="hero.desc">I build production document AI (RAG) systems: I turn documents and manual workflows into automatic answers and faster decisions — saving hours of work every week.</p>
+            <div class="hero-cta" data-reveal="down">
+                <a href="#" class="btn btn-hero-primary cta-primary" data-i18n="cta.primary">Email me to automate workflows</a>
+                <a href="assets/img/CV_GeronimoSaldana_DataEngineer.pdf" class="btn btn-inverted btn-hero-cv cta-cv" download data-i18n="cta.cv">Download CV (PDF)</a>
+            </div>
+        </div><!-- /.hero-content -->
+
+        <div class="hero-arrow page-scroll home-arrow-down">
+            <a class="" href="#intro"><i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+        </div><!-- /.hero-arrow -->
+
+    </div><!-- /.hero -->
+    <!-- End Hero -->
+    
+    <!-- Main content -->
+    <main id="main" class="site-main">
+    
+        <!-- Hello section -->
+		<section class="site-section section-hello" id="intro">
+			<div class="container">
+				<h2 data-reveal="down" data-i18n="intro.title">HELLO AND WELCOME</h2>
+				<p class="section-subtitle" data-reveal="down"><span data-i18n="intro.subtitle">EXPLORE MY PURPOSE</span></p>
+				<div class="row">
+					<div class="col-sm-4">
+						<div class="main-service text-right">
+							<div class="rectangle">
+								<i class="fa fa-calendar" aria-hidden="true"></i>
+							</div><!-- /.rectangle -->
+							<h3 data-reveal="down" data-i18n="intro.s1.title">Focused on information quality</h3>
+							<p data-reveal="down" data-i18n="intro.s1.body">Over 2 years building pipelines for collection, transformation, and data preparation for reports and dashboards with actionable information.</p>
+						</div><!-- /.main-service -->
+                        <div class="main-service text-right">
+                            <div class="rectangle">
+                                <i class="fa fa-comments" aria-hidden="true"></i>
+                            </div>
+                            <h3 data-reveal="down" data-i18n="intro.s2.title">Concise communication</h3>
+                            <p data-reveal="down" data-i18n="intro.s2.body">I built PDF reports, Power BI dashboards, and infographics with Gemini; also web dashboards with Apache ECharts.</p>
+                        </div><!-- /.main-service -->
+					</div>
+					<div class="col-sm-4">
+						<div class="big-rectangle">
+							<img src="assets/img/logo_GSE_sin_fondo.png" alt="">
+						</div><!-- /.big-rectangle -->
+					</div>
+					<div class="col-sm-4">
+                        <div class="main-service text-left">
+                            <div class="rectangle">
+                                <i class="fa fa-check" aria-hidden="true"></i>
+                            </div>
+                            <h3 data-reveal="down" data-i18n="intro.s3.title">Process automation</h3>
+                            <p data-reveal="down" data-i18n="intro.s3.body">I built n8n flows and automations with Selenium or Bash depending on the process: less manual time generating, sending, and transforming records.</p>
+                        </div><!-- /.main-service -->
+						<div class="main-service text-left">
+							<div class="rectangle">
+								<i class="fa fa-list" aria-hidden="true"></i>
+							</div><!-- /.rectangle -->
+							<h3 data-reveal="down" data-i18n="intro.s4.title">Verifiable, easy-to-read results</h3>
+							<p data-reveal="down" data-i18n="intro.s4.body">Clear methodologies, realistic timelines, and deliverables focused on actionable business insights.</p>
+						</div><!-- /.main-service -->
+					</div>
+				</div>
+			</div>
+		</section><!-- /.section-hello -->
+        <!-- End Hello section -->
+
+        <!-- Quote section -->
+		<section class="section-background section-quote background-overlay text-center">
+			<div class="container">
+				<p data-i18n-html="quote.body">I structure work with <span>CRISP-DM</span> and <span>medallion</span> architecture when volume requires it.<br>I have supported data collection and cleaning for more informed decisions in real contexts.</p>
+			</div>
+		</section><!-- /.section-quote -->
+        <!-- End Quote section -->
+
+        <!-- About section -->
+        <section class="site-section section-about text-center" id="about">
+            <div class="container">
+                <h2 data-reveal="down" data-i18n="about.title">ABOUT MY WORK</h2>
+                <p class="section-subtitle" data-reveal><span data-i18n="about.subtitle">My goal is to strengthen data governance for companies by implementing each level of analytics to generate value</span></p>
+                <div class="row">
+                    <div class="col-sm-3 col-xs-6">
+                        <div class="feature-about">
+                            <div class="medium-rectangle rectangle">
+                                <i class="fa fa-leaf" aria-hidden="true"></i>
+                            </div><!-- /.rectangle -->
+                            <h3 data-reveal="down" data-i18n="about.descriptive.title">Descriptive</h3>
+                            <p data-i18n="about.descriptive.body">What happened? I collect and analyze historical data (sales reports, KPI dashboards).</p>
+                        </div><!-- /.feature-about -->
+                    </div>                    
+                    <div class="col-sm-3 col-xs-6">
+                        <div class="feature-about">
+                            <div class="medium-rectangle rectangle">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                            </div><!-- /.rectangle -->
+                            <h3 data-reveal="down" data-i18n="about.diagnostic.title">Diagnostic</h3>
+                            <p data-i18n="about.diagnostic.body">Why did it happen? I identify causes through correlations or drill-down (e.g. a sales drop in a given period).</p>
+                        </div><!-- /.feature-about -->
+                    </div>                    
+                    <div class="col-sm-3 col-xs-6">
+                        <div class="feature-about">
+                            <div class="medium-rectangle rectangle">
+                                <i class="fa fa-bar-chart" aria-hidden="true"></i>
+                            </div><!-- /.rectangle -->
+                            <h3 data-reveal="down" data-i18n="about.predictive.title">Predictive</h3>
+                            <p data-i18n="about.predictive.body">What will happen? I apply ML when there is data and a clear business question (forecasts, customer segmentation).</p>
+                        </div><!-- /.feature-about -->
+                    </div>                    
+                    <div class="col-sm-3 col-xs-6">
+                        <div class="feature-about">
+                            <div class="medium-rectangle rectangle">
+                                <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+                            </div><!-- /.rectangle -->
+                            <h3 data-reveal="down" data-i18n="about.prescriptive.title">Prescriptive</h3>
+                            <p data-i18n="about.prescriptive.body">What to do? I recommend actions based on predictions (e.g. adjust inventory from forecast or promote products by purchase patterns).</p>
+                        </div><!-- /.feature-about -->
+                    </div>
+                </div>
+            </div>
+        </section><!-- /.section-about -->
+        <!-- Skills section -->
+        
+        <!-- Counters section -->
+        <!-- End Counters section -->
+        <section class="site-section section-services" id="services">
+
+            <div class="container-fluid">
+                <h2 data-reveal="down" data-i18n="services.title">TOOLS</h2>
+                <p class="section-subtitle"><span data-i18n="services.subtitle">aligned to the problem, with measurable deliverables</span></p>
+            </div>
+            <div id="pieChart"></div>
+            <div id="lineChart"></div>
+        <!-- Services section -->              
+            <div class="container">
+
+                <div class="carousel slide" id="services-carousel">
+<!-- 
+                    <div class="item-controls text-center">
+                        <a href="#services-carousel" class="left btn carousel-control" data-slide="prev"><i class="fa fa-angle-left" aria-hidden="true"></i>
+                        </a>
+                        <a href="#services-carousel" class="right btn carousel-control" data-slide="next"><i class="fa fa-angle-right" aria-hidden="true"></i>
+                        </a>
+                    </div>/.item-controls -->
+
+                    <div class="carousel-indicators nav-tabs text-center">
+                        <a data-target="#services-carousel" href="#" data-slide-to="0" class="active">
+                            <div class="col-xs-4 col-sm-fifth">
+                                <div class="service">
+                                    <div class="rectangle">
+                                        <i class="fa fa-compass" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="hidden-xs" data-i18n="services.tab1">Business understanding</p>
+                                </div>
+                            </div>
+                        </a><!-- /.item -->
+                        <a data-target="#services-carousel" href="#" data-slide-to="1">
+                            <div class="col-xs-4 col-sm-fifth">
+                                <div class="service">
+                                    <div class="rectangle">
+                                        <i class="fa fa-university" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="hidden-xs" data-i18n="services.tab2">Data architecture</p>
+                                </div>
+                            </div>
+                        </a><!-- /.item -->
+                        <a data-target="#services-carousel" href="#" data-slide-to="2">
+                            <div class="col-xs-4 col-sm-fifth">
+                                <div class="service">
+                                    <div class="rectangle">
+                                        <i class="fa fa-tree" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="hidden-xs" data-i18n="services.tab3">Predictive models</p>
+                                </div>
+                            </div>
+                        </a><!-- /.item -->
+                        <a data-target="#services-carousel" href="#" data-slide-to="3">
+                            <div class="col-xs-4 col-sm-fifth">
+                                <div class="service">
+                                    <div class="rectangle">
+                                        <i class="fa fa-sun-o" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="hidden-xs" data-i18n="services.tab4">LLMs &amp; integrations</p>
+                                </div>
+                            </div>
+                        </a><!-- /.item -->
+                        <a data-target="#services-carousel" href="#" data-slide-to="4">
+                            <div class="col-xs-4 col-sm-fifth">
+                                <div class="service">
+                                    <div class="rectangle">
+                                        <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+                                    </div>
+                                    <p class="hidden-xs" data-i18n="services.tab5">Automation &amp; reporting</p>
+                                </div>
+                            </div>
+                        </a><!-- /.item -->
+                    </div><!-- /.carousel-indicators -->
+                        
+                           
+                    <div class="carousel-inner">
+                        <!-- Item 1 -->   
+                        <div id="item1" class="item tab-pane active">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <div class="service-info">
+                                        <h3 class="service-title" data-i18n="services.s1.title">Strategic consulting to start using data</h3>
+                                        <p data-i18n="services.s1.p1">I implemented data source inventories, Typeform forms, and n8n automation.</p>
+                                        <p data-i18n="services.s1.p2">I digitized paper or PDF processes into queryable structured data.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <img src="assets/img/web-design.jpg" class="img-responsive" alt="">
+                                </div>
+                            </div>
+                        </div><!-- /.item -->
+                        <!-- Item 2 -->   
+                        <div id="item2" class="item tab-pane">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <div class="service-info">
+                                        <h3 class="service-title" data-i18n="services.s2.title">Data architecture</h3>
+                                        <p data-i18n="services.s2.p1">I built data pipelines with a medallion approach when the case requires it.</p>
+                                        <p data-i18n="services.s2.p2">The first step is usually capturing orderly, reliable information before scaling analytics.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <img src="assets/img/web-development.jpg" class="img-responsive" alt="">
+                                </div>
+                            </div>
+                        </div><!-- /.item -->
+                        <!-- Item 3 -->   
+                        <div id="item3" class="item tab-pane">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <div class="service-info">
+                                        <h3 class="service-title" data-i18n="services.s3.title">Predictive model development</h3>
+                                        <p data-i18n="services.s3.p1">I implemented predictive models for sales, demand, or inventory when data and a clear business question exist.</p>
+                                        <p data-i18n="services.s3.p2">The goal is to support decisions with metrics, not replace team judgment.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <img src="assets/img/mobile-development.jpg" class="img-responsive" alt="">
+                                </div>
+                            </div>
+                        </div><!-- /.item -->
+                        <!-- Item 4 -->   
+                        <div id="item4" class="item tab-pane">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <div class="service-info">
+                                        <h3 data-reveal class="service-title" data-i18n="services.s4.title">Custom GPTs for data use</h3>
+                                        <p data-i18n="services.s4.p1">I built GPT assistants on the business's own data.</p>
+                                        <p data-i18n="services.s4.p2">They answer natural-language queries and integrate with n8n or Power BI.</p>
+                                        <p data-i18n="services.s4.p3">They reduce response time for recurring team questions.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <img src="assets/img/seo-optimization.jpg" class="img-responsive" alt="">
+                                </div>
+                            </div>
+                        </div><!-- /.item -->
+                        <!-- Item 5 -->   
+                        <div id="item5" class="item tab-pane">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <div class="service-info">
+                                        <h3 data-reveal class="service-title" data-i18n="services.s5.title">Local LLMs for data privacy</h3>
+                                        <p data-i18n="services.s5.p1">I implemented local LLMs (Ollama and others) for queries without sending data to third parties.</p>
+                                        <p data-i18n="services.s5.p2">Useful when privacy requirements apply; integrable with n8n and reporting.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <img src="assets/img/social-media.jpg" class="img-responsive" alt="">
+                                </div>
+                            </div>
+                        </div><!-- /.item -->
+                    </div><!-- /.carousel-inner -->
+                </div><!-- /.carousel -->
+            </div>
+        </section><!-- /.section-services -->
+        <!-- End Services section -->
+    <!-- History section -->
+        <section class="section-history" id="history">
+            <div class="container">          
+                <div class="text-center section-diff-title">     
+                    <h2 data-reveal="down" data-i18n="history.title">My education path</h2>
+                    <p data-reveal="down" data-i18n="history.subtitle">Training and experience</p>
+                </div> 
+                <!-- Timeline --> 
+                <ul class="timeline">
+                    <!-- Timeline badge --> 
+                    <li class="timeline-start">
+                        <div class="rectangle"><span>2018</span></div>
+                    </li><!-- /.timeline-start -->
+
+                    <!-- Timeline job & description  --> 
+                    <li>
+                        <div class="rectangle timeline-rectangle"></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <div class="timeline-date">
+                                    <p>Platzi</p>
+                                </div><!-- /.timeline-date -->
+                                <div class="timeline-position">
+                                    <p data-i18n="history.platzi.role">Software development fundamentals</p>
+                                </div><!-- /.timeline-position -->
+                            </div><!-- /.timeline-heading -->
+                            <div class="timeline-body">
+                                <div class="timeline-body-thumb">
+                                    <img src="assets/img/platzi.png" class="img-res" alt="">
+                                </div><!-- /.timeline-body-thumb -->
+                                <p data-i18n="history.platzi.p1">Certification in Git and GitHub.</p>
+                                <p data-i18n="history.platzi.p2">Certification in software engineering fundamentals.</p>
+                                <p data-i18n="history.platzi.p3">Certification in Docker.</p>
+                                <p data-i18n="history.platzi.p4">Certification in remote work.</p>
+                            </div><!-- /.timeline-body -->
+                        </div><!-- /.timeline-panel -->
+                    </li>
+
+                    <!-- Timeline badge --> 
+                    <li class="timeline-start">
+                        <div class="rectangle"><span>2021</span></div>
+                    </li><!-- /.timeline-start -->
+
+                    <!-- Timeline job & description, inverted  --> 
+                    <li class="timeline-inverted">
+                        <div class="rectangle timeline-rectangle"></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                               <div class="timeline-position">
+                                    <p data-i18n="history.sena.org">National learning service</p>
+                                </div><!-- /.timeline-position -->
+                                <div class="timeline-date">
+                                    <p>SENA</p>
+                                </div><!-- /.timeline-date -->
+                            </div><!-- /.timeline-heading -->
+                            <div class="timeline-body">
+                                <div class="timeline-body-thumb">
+                                    <img src="assets/img/sena.png" class="img-res" alt="">
+                                </div><!-- /.timeline-body-thumb -->
+                                <p data-i18n="history.sena.p1">Software programming technician.</p>
+                                <p data-i18n="history.sena.p2">Relational database design.</p>
+                                <p data-i18n="history.sena.p3">Software quality models.</p>
+                                <p data-i18n="history.sena.p4">Computer architecture.</p>
+                            </div><!-- /.timeline-body -->
+                        </div><!-- /.timeline-panel -->
+                    </li><!-- /.timeline-inverted -->
+
+                    <!-- Timeline job & description  --> 
+                    <li>
+                        <div class="rectangle timeline-rectangle"></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <div class="timeline-date">
+                                    <p>UMANIZALES</p>
+                                </div><!-- /.timeline-date -->
+                                <div class="timeline-position">
+                                    <p data-i18n="history.umanizales.org">University of Manizales</p>
+                                </div><!-- /.timeline-position -->
+                            </div><!-- /.timeline-heading -->
+                            <div class="timeline-body">
+                                <div class="timeline-body-thumb">
+                                    <img src="assets/img/logo-umanizales.png" class="img-res" alt="">
+                                </div><!-- /.timeline-body-thumb -->
+                                <p data-i18n="history.umanizales.p1">Data analytics engineering degree.</p>
+                            </div><!-- /.timeline-body -->
+                        </div><!-- /.timeline-panel -->
+                    </li>
+
+                    <!-- Timeline Badge  --> 
+                    <li class="timeline-end">
+                        <div class="rectangle"><span>2026</span></div>
+                    </li><!-- /.timeline-end -->
+                </ul><!-- /.timeline -->
+            </div>
+        </section><!-- /.section-history -->
+       <!-- End History section  -->
+
+        <!-- Cases section (real production work) -->
+        <style>
+            .section-cases { padding: 90px 0; background: #ffffff; }
+            .section-cases .cases-head { text-align:center; max-width:780px; margin:0 auto 55px; }
+            .section-cases .cases-badge { display:inline-block; background:#1e2a4a; color:#fff; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; padding:7px 16px; border-radius:20px; margin-bottom:20px; }
+            .section-cases .cases-head h2 { margin:0 0 14px; color:#1e2a4a; }
+            .section-cases .cases-head p { color:#5b6b8c; font-size:17px; line-height:1.6; margin:0; }
+            .case-card { background:#f7f9fc; border:1px solid #e6ebf2; border-radius:16px; padding:34px; margin-bottom:34px; box-shadow:0 8px 28px rgba(20,30,60,.06); }
+            .case-card__head { display:flex; align-items:center; gap:16px; margin-bottom:26px; flex-wrap:wrap; }
+            .case-card__icon { width:50px; height:50px; border-radius:13px; background:#1e2a4a; color:#fff; display:flex; align-items:center; justify-content:center; font-size:22px; flex:0 0 auto; }
+            .case-card__titles { flex:1 1 auto; min-width:200px; }
+            .case-card__title { margin:0; font-size:23px; color:#1e2a4a; }
+            .case-card__tag { font-size:12px; text-transform:uppercase; letter-spacing:1.5px; color:#7c89a6; }
+            .case-grid { display:grid; grid-template-columns: 1.1fr 1.2fr 1fr; gap:26px; }
+            .case-block h4 { font-size:13px; text-transform:uppercase; letter-spacing:1.5px; color:#8a97b1; margin:0 0 12px; }
+            .case-block p { color:#3a4a66; font-size:15px; line-height:1.6; margin:0; }
+            .case-flow { display:flex; flex-direction:column; gap:7px; }
+            .case-flow__step { background:#fff; border:1px solid #dfe6f0; border-radius:9px; padding:9px 12px; font-size:13px; color:#1e2a4a; text-align:center; font-weight:600; }
+            .case-flow__arrow { text-align:center; color:#9aa7c2; font-size:13px; line-height:1; }
+            .case-metric { font-size:34px; font-weight:700; color:#1f8a4c; line-height:1.1; }
+            .case-metric + .case-metric { margin-top:18px; }
+            .case-metric small { display:block; font-size:13px; font-weight:400; color:#5b6b8c; margin-top:6px; }
+            .cases-disclaimer { text-align:center; color:#9aa7c2; font-size:13px; margin-top:8px; }
+            .case-card__repo { margin-top: 22px; padding-top: 18px; border-top: 1px solid #e6ebf2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+            .case-repo-link { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #1e2a4a; text-decoration: none; }
+            .case-repo-link:hover, .case-repo-link:focus { color: #0327AB; text-decoration: none; }
+            .case-repo-hint { font-size: 12px; color: #9aa7b8; margin: 0; }
+            @media (max-width: 768px){ .case-grid{ grid-template-columns:1fr; gap:24px; } .case-card__repo { flex-direction: column; align-items: flex-start; } }
+            .hero-cta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; padding: 0 15px; }
+            .hero-cta .btn { text-transform: none; letter-spacing: 0; font-size: 15px; }
+            .hero-content .hero-job-desc { text-transform: none; }
+            .contact-cta-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 28px 0 10px; }
+            .contact-cta-row .btn { text-transform: none; letter-spacing: 0; min-width: 220px; }
+            .contact-form-label { text-align: center; color: #7c89a6; margin: 40px 0 0; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+            .lang-toggle { display: flex; align-items: center; gap: 6px; padding: 18px 0 18px 12px !important; }
+            .lang-btn { background: transparent; border: 0; color: #fff; font-weight: 700; font-size: 13px; padding: 4px 6px; opacity: 0.65; cursor: pointer; }
+            .lang-btn.is-active { opacity: 1; color: #0327AB; border-bottom: 2px solid #0327AB; }
+            .lang-divider { color: rgba(255,255,255,.45); font-size: 12px; }
+        </style>
+        <section class="section-cases" id="cases">
+            <div class="container">
+                <div class="cases-head">
+                    <span class="cases-badge" data-reveal="down" data-i18n="cases.badge">Production cases</span>
+                    <h2 data-reveal="down" data-i18n="cases.title">FROM DOCUMENTS AND PROCESSES TO SYSTEMS THAT ANSWER ON THEIR OWN</h2>
+                    <p data-reveal="down" data-i18n="cases.intro">Document AI and automation systems already running in production. Each case: the problem, the architecture, and a measurable result.</p>
+                </div>
+
+                <!-- Case 1: OCR + semantic search (RAG) -->
+                <div class="case-card" data-reveal>
+                    <div class="case-card__head">
+                        <div class="case-card__icon"><i class="fa fa-file-text-o" aria-hidden="true"></i></div>
+                        <div class="case-card__titles">
+                            <h3 class="case-card__title" data-i18n="cases.c1.title">OCR + semantic document search (RAG)</h3>
+                            <span class="case-card__tag" data-i18n="cases.c1.tag">Document AI · production RAG</span>
+                        </div>
+                    </div>
+                    <div class="case-grid">
+                        <div class="case-block">
+                            <h4 data-i18n="cases.label.problem">Problem</h4>
+                            <p data-i18n="cases.c1.problem">Hundreds of documents (PDFs, scans, contracts) where finding a specific fact took hours of manual reading. Knowledge was trapped in unsearchable files.</p>
+                        </div>
+                        <div class="case-block">
+                            <h4 data-i18n="cases.label.architecture">Architecture</h4>
+                            <div class="case-flow">
+                                <div class="case-flow__step" data-i18n="cases.c1.flow1">Documents (PDF / scan)</div>
+                                <div class="case-flow__arrow">&#9660;</div>
+                                <div class="case-flow__step" data-i18n="cases.c1.flow2">OCR + text cleanup</div>
+                                <div class="case-flow__arrow">&#9660;</div>
+                                <div class="case-flow__step">Embeddings &#8594; Vector DB (Qdrant)</div>
+                                <div class="case-flow__arrow">&#9660;</div>
+                                <div class="case-flow__step" data-i18n="cases.c1.flow4">LLM + RAG (cited answer)</div>
+                            </div>
+                        </div>
+                        <div class="case-block">
+                            <h4 data-i18n="cases.label.result">Result</h4>
+                            <div class="case-metric">~90%<small data-i18n="cases.c1.metric1">less time to find information (hours → seconds)*</small></div>
+                            <div class="case-metric">24/7<small data-i18n="cases.c1.metric2">natural-language queries across the full archive</small></div>
+                        </div>
+                    </div>
+                    <div class="case-card__repo">
+                        <a href="https://github.com/Gergash/Experimentos-y-Data-Science/tree/master/n8n_projects" class="case-repo-link" data-case="c1" target="_blank" rel="noopener noreferrer">
+                            <i class="fa fa-github" aria-hidden="true"></i>
+                            <span data-i18n="cases.viewRepo">View code on GitHub</span>
+                        </a>
+                        <p class="case-repo-hint" data-i18n="cases.repoHint">End-to-end workflows you can inspect and run</p>
+                    </div>
+                </div>
+
+                <!-- Case 2: n8n + Chatwoot orchestration -->
+                <div class="case-card" data-reveal>
+                    <div class="case-card__head">
+                        <div class="case-card__icon"><i class="fa fa-comments-o" aria-hidden="true"></i></div>
+                        <div class="case-card__titles">
+                            <h3 class="case-card__title" data-i18n="cases.c2.title">Support orchestration with n8n + Chatwoot</h3>
+                            <span class="case-card__tag" data-i18n="cases.c2.tag">Automation · AI agents</span>
+                        </div>
+                    </div>
+                    <div class="case-grid">
+                        <div class="case-block">
+                            <h4 data-i18n="cases.label.problem">Problem</h4>
+                            <p data-i18n="cases.c2.problem">100% manual customer support: slow replies, agents overwhelmed by repeated questions, and no coverage outside business hours.</p>
+                        </div>
+                        <div class="case-block">
+                            <h4 data-i18n="cases.label.architecture">Architecture</h4>
+                            <div class="case-flow">
+                                <div class="case-flow__step" data-i18n="cases.c2.flow1">Customer (Chatwoot / messaging)</div>
+                                <div class="case-flow__arrow">&#9660;</div>
+                                <div class="case-flow__step" data-i18n="cases.c2.flow2">n8n orchestration</div>
+                                <div class="case-flow__arrow">&#9660;</div>
+                                <div class="case-flow__step" data-i18n="cases.c2.flow3">AI agent + RAG (knowledge base)</div>
+                                <div class="case-flow__arrow">&#9660;</div>
+                                <div class="case-flow__step" data-i18n="cases.c2.flow4">Auto-reply / escalate to human</div>
+                            </div>
+                        </div>
+                        <div class="case-block">
+                            <h4 data-i18n="cases.label.result">Result</h4>
+                            <div class="case-metric">~70%<small data-i18n="cases.c2.metric1">of queries resolved without human intervention*</small></div>
+                            <div class="case-metric">&#60;1 min<small data-i18n="cases.c2.metric2">first-response time, any hour of the day</small></div>
+                        </div>
+                    </div>
+                    <div class="case-card__repo">
+                        <a href="https://github.com/Gergash/Experimentos-y-Data-Science/blob/master/n8n_projects/WhatsApp%20Bot%20Power%20Ups%20SAS%20-%20Chatwoot%20Integration%205.json" class="case-repo-link" data-case="c2" target="_blank" rel="noopener noreferrer">
+                            <i class="fa fa-github" aria-hidden="true"></i>
+                            <span data-i18n="cases.viewRepo">View code on GitHub</span>
+                        </a>
+                        <p class="case-repo-hint" data-i18n="cases.repoHint">End-to-end workflows you can inspect and run</p>
+                    </div>
+                </div>
+
+                <p class="cases-disclaimer" data-i18n="cases.disclaimer">*Approximate, anonymized metrics for client confidentiality.</p>
+            </div>
+        </section>
+        <!-- End Cases section -->
+
+        <!-- Trabajo técnico aplicado -->
+        <section class="site-section section-works" id="works">
+            <div class="container">
+                <h2 data-reveal data-i18n="works.title">APPLIED TECHNICAL WORK</h2>
+                <p class="section-subtitle" data-reveal="down"><span data-i18n="works.subtitle">Near-production implementations: automation, data, and reporting</span></p>
+
+                <div class="portfolio">
+                    <div class="row portfolio-applied">
+                        <div class="col-md-4 col-sm-6 col-xs-12" data-groups='["applied"]'>
+                            <div class="portfolio-item">
+                                <div class="portfolio-item-thumb">
+                                    <img src="assets/img/n8n_workflos_auto.png" data-i18n-alt="works.n8n.title" alt="AI workflows with n8n" class="img-res">
+                                    <a href="#" class="rectangle" data-toggle="modal" data-target="#portfolioItem12">
+                                        <i class="fa fa-plus"></i>
+                                    </a>
+                                </div>
+                                <div class="portfolio-info">
+                                    <h3 data-i18n="works.n8n.title">AI workflows with n8n</h3>
+                                    <p data-i18n="works.n8n.desc">Automation · agents and orchestration</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6 col-xs-12" data-groups='["applied"]'>
+                            <div class="portfolio-item">
+                                <div class="portfolio-item-thumb">
+                                    <img src="assets/img/pythonSQL.png" data-i18n-alt="works.python.title" alt="Python + PostgreSQL pipeline" class="img-res">
+                                    <a href="#" class="rectangle" data-toggle="modal" data-target="#portfolioItem11">
+                                        <i class="fa fa-plus"></i>
+                                    </a>
+                                </div>
+                                <div class="portfolio-info">
+                                    <h3 data-i18n="works.python.title">Python + PostgreSQL pipeline</h3>
+                                    <p data-i18n="works.python.desc">ETL, models, and RFM segmentation</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6 col-xs-12" data-groups='["applied"]'>
+                            <div class="portfolio-item">
+                                <div class="portfolio-item-thumb">
+                                    <img src="assets/img/powerbi.png" data-i18n-alt="works.powerbi.title" alt="Power BI dashboards" class="img-res">
+                                    <a href="#" class="rectangle" data-toggle="modal" data-target="#portfolioItem8">
+                                        <i class="fa fa-plus"></i>
+                                    </a>
+                                </div>
+                                <div class="portfolio-info">
+                                    <h3 data-i18n="works.powerbi.title">Power BI dashboards</h3>
+                                    <p data-i18n="works.powerbi.desc">Reporting · KPIs and tracking</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fundamentos / laboratorio -->
+        <section class="site-section section-works section-lab" id="lab" style="padding-top:0;">
+            <div class="container">
+                <h2 data-reveal data-i18n="lab.title">FUNDAMENTALS / LAB</h2>
+                <p class="section-subtitle" data-reveal="down"><span data-i18n="lab.subtitle">Training notebooks in ML and statistics — solid analytical base, not production cases</span></p>
+
+                <div class="portfolio">
+                    <div id="grid">
+                        <div class="col-md-4 col-sm-6 col-xs-12" data-groups='["lab"]'>
+                            <div class="portfolio-item">
+                                <div class="portfolio-item-thumb">
+                                    <img src="assets/img/tecnica_EDA.png" data-i18n-alt="lab.eda.title" alt="Exploratory analysis (EDA)" class="img-res">
+                                    <a href="#" class="rectangle" data-toggle="modal" data-target="#portfolioItem3">
+                                        <i class="fa fa-plus"></i>
+                                    </a>
+                                </div>
+                                <div class="portfolio-info">
+                                    <h3 data-i18n="lab.eda.title">Exploratory analysis (EDA)</h3>
+                                    <p data-i18n="lab.eda.desc">Lab · data quality and patterns</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6 col-xs-12" data-groups='["lab"]'>
+                            <div class="portfolio-item">
+                                <div class="portfolio-item-thumb">
+                                    <img src="assets/img/algoritmo_K_means.png" alt="K-means" class="img-res">
+                                    <a href="#" class="rectangle" data-toggle="modal" data-target="#portfolioItem2">
+                                        <i class="fa fa-plus"></i>
+                                    </a>
+                                </div>
+                                <div class="portfolio-info">
+                                    <h3 data-i18n="lab.kmeans.title">K-means segmentation</h3>
+                                    <p data-i18n="lab.kmeans.desc">Lab · clustering</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6 col-xs-12" data-groups='["lab"]'>
+                            <div class="portfolio-item">
+                                <div class="portfolio-item-thumb">
+                                    <img src="assets/img/arboles_de_decision.png" data-i18n-alt="lab.trees.title" alt="Decision trees" class="img-res">
+                                    <a href="#" class="rectangle" data-toggle="modal" data-target="#portfolioItem6">
+                                        <i class="fa fa-plus"></i>
+                                    </a>
+                                </div>
+                                <div class="portfolio-info">
+                                    <h3 data-i18n="lab.trees.title">Decision trees</h3>
+                                    <p data-i18n="lab.trees.desc">Lab · interpretable classification</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Works section --> 
+
+        <!-- Stack técnico section -->
+        <style>
+            .section-stack { padding: 80px 0; background:#f7f9fc; }
+            .section-stack h2 { color:#1e2a4a; }
+            .section-stack .stack-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; margin-top:34px; }
+            .section-stack .stack-cat { background:#fff; border:1px solid #e6ebf2; border-radius:13px; padding:26px; }
+            .section-stack .stack-cat h4 { color:#1e2a4a; margin:0 0 12px; font-size:16px; letter-spacing:.3px; }
+            .section-stack .stack-cat p { color:#5b6b8c; font-size:14px; margin:0; line-height:1.6; }
+            @media (max-width:768px){ .section-stack .stack-grid{ grid-template-columns:1fr 1fr; } }
+            @media (max-width:480px){ .section-stack .stack-grid{ grid-template-columns:1fr; } }
+        </style>
+        <section class="site-section section-stack text-center" id="stack">
+            <div class="container">
+                <h2 data-reveal="down" data-i18n="stack.title">TECH STACK</h2>
+                <p class="section-subtitle" data-reveal="down"><span data-i18n="stack.subtitle">Tools I use depending on the problem</span></p>
+                <div class="stack-grid" style="text-align:left;">
+                    <div class="stack-cat" data-reveal>
+                        <h4 data-i18n="stack.ai.title">AI &amp; RAG</h4>
+                        <p data-i18n="stack.ai.body">LangChain, Qdrant, embeddings, OCR, Gemini / Ollama (local LLMs)</p>
+                    </div>
+                    <div class="stack-cat" data-reveal>
+                        <h4 data-i18n="stack.auto.title">Automation</h4>
+                        <p data-i18n="stack.auto.body">n8n, Chatwoot, Selenium, Bash scripting, Typeform</p>
+                    </div>
+                    <div class="stack-cat" data-reveal>
+                        <h4 data-i18n="stack.data.title">Data &amp; BI</h4>
+                        <p data-i18n="stack.data.body">PostgreSQL, SQLAlchemy, Power BI, Apache ECharts</p>
+                    </div>
+                    <div class="stack-cat" data-reveal>
+                        <h4 data-i18n="stack.bigdata.title">Big Data</h4>
+                        <p data-i18n="stack.bigdata.body">Apache Spark, PySpark, Hadoop</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Stack técnico section -->
+
+        <!-- Me section --> 
+        <section class="section-background section-me background-overlay text-center">
+            <div class="container">
+                <h2 data-reveal="down" data-i18n="me.title">Ready to automate a document or support workflow?</h2>
+                <div class="contact-cta-row">
+                    <a href="#" class="btn cta-primary" data-i18n="cta.primary">Email me to automate workflows</a>
+                    <a href="assets/img/CV_GeronimoSaldana_DataEngineer.pdf" class="btn btn-inverted cta-cv" download data-i18n="cta.cv">Download CV (PDF)</a>
+                </div>
+            </div>
+        </section><!-- /.section-me -->
+        <!-- End Me section --> 
+
+        <!-- Contacts section -->
+        <section class="site-section section-contact" id="contact">
+            <div class="container">
+                <h2 data-i18n="contact.title">CONTACT</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">One conversation to scope the problem, the stack, and a realistic timeline.</p>
+                <div class="contact-cta-row">
+                    <a href="#" class="btn cta-primary" data-i18n="cta.primary">Email me to automate workflows</a>
+                    <a href="assets/img/CV_GeronimoSaldana_DataEngineer.pdf" class="btn btn-inverted cta-cv" download data-i18n="cta.cv">Download CV (PDF)</a>
+                </div>
+                <p class="contact-form-label" data-i18n="contact.formLabel">Or send a message</p>
+                <div class="row">
+                    <div class="col-md-8 col-md-offset-2 col-sm-10 col-sm-offset-1 col-xs-12">
+                        <form id="contact-form">
+                            <div class="row">
+                                <div class="col-md-6 form-group">
+                                    <input type="text" id="from_name" name="from_name"
+                                        class="form-control" data-i18n-placeholder="contact.name"
+                                        placeholder="Your name" required>
+                                </div>
+                                <div class="col-md-6 form-group mt-3 mt-md-0">
+                                    <input type="email" id="reply_to" name="reply_to"
+                                        class="form-control" data-i18n-placeholder="contact.email"
+                                        placeholder="Your email" required>
+                                </div>
+                            </div>
+                            <div class="form-group mt-3">
+                                <textarea id="message" name="message" class="form-control"
+                                    data-i18n-placeholder="contact.message"
+                                    rows="5" placeholder="Your message" required></textarea>
+                            </div>
+                            <div class="col-sm-12">
+                                <button type="submit" id="submit-btn" class="btn btn-inverted" data-i18n="contact.submit">Send message</button>
+                            </div>
+                            <div id="form-status" style="margin-top:12px; text-align:center; font-weight:500;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section><!-- /.section-contact-->
+        <!-- End Contacts section -->
+
+        <!-- EmailJS SDK -->
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+        
+        <!-- Social Networks section --> 
+        <section class="section-networks blue-bg">
+            <div class="container">
+                <a href="https://x.com/EspinalGeronimo" class="rectangle" target="_blank" rel="noopener noreferrer">
+                    <i class="fa fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/gero_saldae/" class="rectangle" target="_blank" rel="noopener noreferrer">
+                    <i class="fa fa-instagram"></i>
+                </a>
+                <a href="https://github.com/Gergash" class="rectangle" target="_blank" rel="noopener noreferrer">
+                    <i class="fa fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/geronimo-saldaña-espinal-b253821a7/" class="rectangle" target="_blank" rel="noopener noreferrer">
+                    <i class="fa fa-linkedin"></i>
+                </a>
+            </div>
+        </section><!-- /.section-networks-->
+        <!-- End Social Networks section -->
+
+        <!-- Certifications strip (footer support, not headline) -->
+        <style>
+            .section-certs { padding: 26px 0 32px; background: #f3f5f8; border-top: 1px solid #e6ebf2; }
+            .section-certs .certs-label { text-align: center; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #9aa7b8; margin: 0 0 14px; font-weight: 600; }
+            .section-certs .certs-strip { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px 26px; list-style: none; padding: 0; margin: 0; }
+            .section-certs .certs-strip li { display: flex; align-items: center; gap: 7px; opacity: 0.5; filter: grayscale(100%); transition: opacity 0.2s ease; }
+            .section-certs .certs-strip li:hover { opacity: 0.78; }
+            .section-certs .certs-strip img { height: 20px; width: auto; max-width: 72px; object-fit: contain; display: block; }
+            .section-certs .cert-text { font-size: 11px; font-weight: 700; color: #7c89a0; letter-spacing: 0.4px; text-transform: uppercase; }
+            .section-certs .certs-note { text-align: center; font-size: 11px; color: #b4becc; margin: 12px 0 0; max-width: 520px; margin-left: auto; margin-right: auto; line-height: 1.5; }
+        </style>
+        <section class="section-certs" id="certs" aria-label="Training and certifications">
+            <div class="container">
+                <p class="certs-label" data-i18n="certs.label">Training &amp; certifications</p>
+                <ul class="certs-strip">
+                    <li title="Databricks">
+                        <img src="https://cdn.simpleicons.org/databricks/6b7a90" alt="" width="72" height="20" loading="lazy">
+                        <span class="cert-text" data-i18n="certs.databricks">Databricks</span>
+                    </li>
+                    <li title="IBM">
+                        <img src="https://cdn.simpleicons.org/ibm/6b7a90" alt="" width="72" height="20" loading="lazy">
+                        <span class="cert-text" data-i18n="certs.ibm">IBM</span>
+                    </li>
+                    <li title="PyTorch">
+                        <img src="https://cdn.simpleicons.org/pytorch/6b7a90" alt="" width="72" height="20" loading="lazy">
+                        <span class="cert-text" data-i18n="certs.pytorch">PyTorch</span>
+                    </li>
+                    <li title="Docker">
+                        <img src="https://cdn.simpleicons.org/docker/6b7a90" alt="" width="72" height="20" loading="lazy">
+                        <span class="cert-text" data-i18n="certs.docker">Docker</span>
+                    </li>
+                    <li title="Apache Spark">
+                        <img src="https://cdn.simpleicons.org/apachedspark/6b7a90" alt="" width="72" height="20" loading="lazy">
+                        <span class="cert-text" data-i18n="certs.spark">Apache Spark</span>
+                    </li>
+                    <li title="Platzi"><span class="cert-text" data-i18n="certs.platzi">Platzi</span></li>
+                    <li title="SENA"><span class="cert-text" data-i18n="certs.sena">SENA</span></li>
+                </ul>
+                <p class="certs-note" data-i18n="certs.note">Formal credentials — exposure and coursework, not production deliverables</p>
+            </div>
+        </section>
+        <!-- End Certifications strip -->
+
+    </main><!-- /#main -->
+    <!-- End Main content -->
+
+    <!-- Footer --> 
+    <footer id="colophon" class="site-footer">
+
+        <div class="container-fluid">
+
+            <ul class="list-unstyled list-inline">
+                <li class="page-scroll"><a href="#top" data-i18n="nav.home">Home</a></li>
+                <li class="page-scroll"><a href="#about" data-i18n="nav.about">About</a></li>
+                <li class="page-scroll"><a href="#services" data-i18n="nav.services">Services</a></li>
+                <li class="page-scroll"><a href="#cases" data-i18n="nav.cases">Cases</a></li>
+                <li class="page-scroll"><a href="#history" data-i18n="nav.education">Education</a></li>
+                <li class="page-scroll"><a href="#works" data-i18n="nav.applied">Applied</a></li>
+                <li class="page-scroll"><a href="#lab" data-i18n="nav.lab">Lab</a></li>
+                <li class="page-scroll"><a href="#stack">Stack</a></li>
+                <li class="page-scroll"><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <div class="page-scroll">
+                <a href="#top" class="rectangle">
+                    <i class="fa fa-angle-double-up"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="container text-center">
+            <p class="copyright">&copy; Geronimo Saldaña - 2025</p>
+        </div>
+
+    </footer><!-- /#footer -->
+    <!-- End Footer --> 
+
+    <!-- Modals -->
+    <div id="portfolioItem1" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/curva_t_stutens.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="t-student.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem2" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/portfolio-2.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="k-means.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem3" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/portfolio-4.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="eda.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>  
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem4" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/portfolio-3.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="regresion-lineal-multiple.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem5" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/portfolio-5.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="pca.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem6" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/portfolio-6.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="tree-decision.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>  
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem7" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/esquema_sql.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                    <!-- Botón -->
+                  <button id="openSqlModal" data-i18n="modal.viewSql">View SQL script</button>
+                    <!-- Modal -->
+                    <div id="sqlModal" class="modal">
+                      <div class="modal-content">
+                      <span class="close">&times;</span>
+                      <h2 data-i18n="modal.sqlTitle">SQL script — Bike store database (PostgreSQL)</h2>
+                      <pre>
+                      <code class="language-sql" id="sqlCode">
+-- ================================================
+-- ESQUEMA: Tienda de Bicicletas | PostgreSQL
+-- ================================================
+
+-- TABLAS BASE
+CREATE TABLE brands (
+    brand_id   INTEGER PRIMARY KEY,
+    brand_name TEXT
+);
+
+CREATE TABLE categories (
+    category_id   INTEGER PRIMARY KEY,
+    category_name TEXT
+);
+
+CREATE TABLE products (
+    product_id   INTEGER PRIMARY KEY,
+    product_name TEXT,
+    brand_id     INTEGER,
+    category_id  INTEGER,
+    model_year   INTEGER,
+    list_price   FLOAT
+);
+
+CREATE TABLE stores (
+    store_id   INTEGER PRIMARY KEY,
+    store_name TEXT,
+    phone      VARCHAR,
+    email      TEXT,
+    street     TEXT,
+    city       TEXT,
+    state      TEXT,
+    zip_code   NUMERIC
+);
+
+CREATE TABLE staffs (
+    staff_id   INTEGER PRIMARY KEY,
+    first_name TEXT,
+    last_name  TEXT,
+    email      TEXT,
+    phone      VARCHAR,
+    active     NUMERIC,
+    store_id   INTEGER,
+    manager_id NUMERIC
+);
+
+CREATE TABLE customers (
+    customer_id INTEGER PRIMARY KEY,
+    first_name  TEXT,
+    last_name   TEXT,
+    phone       VARCHAR,
+    email       TEXT,
+    street      TEXT,
+    city        TEXT,
+    state       TEXT,
+    zip_code    NUMERIC
+);
+
+CREATE TABLE orders (
+    order_id      INTEGER PRIMARY KEY,
+    customer_id   INTEGER,
+    order_status  NUMERIC,
+    order_date    DATE,
+    required_date DATE,
+    shipped_date  DATE,
+    store_id      INTEGER,
+    staff_id      INTEGER
+);
+
+CREATE TABLE order_items (
+    order_id   INTEGER,
+    item_id    NUMERIC,
+    product_id INTEGER,
+    quantity   NUMERIC,
+    list_price FLOAT,
+    discount   FLOAT,
+    PRIMARY KEY (order_id, item_id)
+);
+
+CREATE TABLE stocks (
+    store_id   INTEGER,
+    product_id INTEGER,
+    quantity   NUMERIC,
+    PRIMARY KEY (store_id, product_id)
+);
+
+-- ================================================
+-- LLAVES FORANEAS
+-- ================================================
+ALTER TABLE products    ADD CONSTRAINT fk_brand       FOREIGN KEY (brand_id)    REFERENCES brands(brand_id);
+ALTER TABLE products    ADD CONSTRAINT fk_category    FOREIGN KEY (category_id) REFERENCES categories(category_id);
+ALTER TABLE orders      ADD CONSTRAINT fk_customer    FOREIGN KEY (customer_id) REFERENCES customers(customer_id);
+ALTER TABLE orders      ADD CONSTRAINT fk_store       FOREIGN KEY (store_id)    REFERENCES stores(store_id);
+ALTER TABLE orders      ADD CONSTRAINT fk_staff       FOREIGN KEY (staff_id)    REFERENCES staffs(staff_id);
+ALTER TABLE order_items ADD CONSTRAINT fk_order       FOREIGN KEY (order_id)    REFERENCES orders(order_id);
+ALTER TABLE order_items ADD CONSTRAINT fk_product     FOREIGN KEY (product_id)  REFERENCES products(product_id);
+ALTER TABLE staffs      ADD CONSTRAINT fk_mgr_store   FOREIGN KEY (store_id)    REFERENCES stores(store_id);
+ALTER TABLE stocks      ADD CONSTRAINT fk_stk_store   FOREIGN KEY (store_id)    REFERENCES stores(store_id);
+ALTER TABLE stocks      ADD CONSTRAINT fk_stk_product FOREIGN KEY (product_id)  REFERENCES products(product_id);
+
+-- INDICES DE RENDIMIENTO
+CREATE INDEX idx_orders_date      ON orders(order_date);
+CREATE INDEX idx_order_items_prod ON order_items(product_id);
+CREATE INDEX idx_stocks_product   ON stocks(product_id);
+
+-- ================================================
+-- CONSULTAS ANALITICAS
+-- ================================================
+
+-- Total de ventas por anio
+SELECT
+    DATE_PART('year', o.order_date)  AS year,
+    SUM(oi.quantity * oi.list_price) AS revenue
+FROM orders o
+JOIN order_items oi ON oi.order_id = o.order_id
+GROUP BY year
+ORDER BY year;
+
+-- Top 10 productos mas vendidos
+SELECT
+    p.product_name,
+    SUM(oi.quantity) AS total_units
+FROM order_items oi
+JOIN products p ON p.product_id = oi.product_id
+GROUP BY p.product_name
+ORDER BY total_units DESC
+LIMIT 10;
+
+-- Inventario total por tienda
+SELECT
+    s.store_name,
+    SUM(st.quantity) AS total_stock
+FROM stores s
+JOIN stocks st ON st.store_id = s.store_id
+GROUP BY s.store_name
+ORDER BY total_stock DESC;
+
+-- Mapa de relaciones entre tablas (Foreign Keys activas)
+SELECT
+    pk_t.relname AS tabla_madre,
+    fk_t.relname AS tabla_hija,
+    con.conname  AS nombre_relacion
+FROM pg_constraint con
+JOIN pg_class AS fk_t ON con.conrelid  = fk_t.oid
+JOIN pg_class AS pk_t ON con.confrelid = pk_t.oid
+WHERE con.contype = 'f';
+
+-- ================================================
+-- VISTAS Y KPIs
+-- ================================================
+
+-- Vista: resumen de ventas por orden (JOIN de 5 tablas)
+CREATE VIEW sales_summary AS
+SELECT
+    o.order_id,
+    o.order_date,
+    c.first_name || ' ' || c.last_name   AS customer_name,
+    s.store_name,
+    st.first_name || ' ' || st.last_name AS staff_name,
+    SUM(oi.quantity * oi.list_price)     AS order_total
+FROM orders o
+JOIN customers   c  ON c.customer_id = o.customer_id
+JOIN stores      s  ON s.store_id    = o.store_id
+JOIN staffs      st ON st.staff_id   = o.staff_id
+JOIN order_items oi ON oi.order_id   = o.order_id
+GROUP BY
+    o.order_id,
+    c.first_name, c.last_name,
+    s.store_name,
+    st.first_name, st.last_name;
+
+-- Vista: ventas anuales (base para el KPI YoY)
+CREATE OR REPLACE VIEW yearly_sales AS
+SELECT
+    DATE_PART('year', o.order_date)  AS year,
+    SUM(oi.quantity * oi.list_price) AS total_sales
+FROM orders o
+JOIN order_items oi ON oi.order_id = o.order_id
+GROUP BY year
+ORDER BY year;
+
+-- KPI: Crecimiento de ventas anio vs anio (YoY)
+-- ROW_NUMBER() como window function hace este KPI escalable y automatico:
+-- siempre compara el anio mas reciente vs el anterior sin hardcodear fechas.
+CREATE OR REPLACE VIEW kpi_sales_latest_yoy AS
+WITH ranked_sales AS (
+    SELECT
+        year,
+        total_sales,
+        ROW_NUMBER() OVER (ORDER BY year DESC) AS rn
+    FROM yearly_sales
+)
+SELECT
+    curr.year        AS current_year,
+    prev.year        AS previous_year,
+    curr.total_sales AS current_sales,
+    prev.total_sales AS previous_sales,
+    curr.total_sales - prev.total_sales AS difference,
+    ROUND(
+        (((curr.total_sales - prev.total_sales) / prev.total_sales) * 100)::NUMERIC,
+        2
+    ) AS growth_percentage,
+    CASE
+        WHEN curr.total_sales > prev.total_sales THEN 'CRECIMIENTO'
+        ELSE 'DISMINUCION'
+    END AS status
+FROM ranked_sales curr
+JOIN ranked_sales prev ON curr.rn = 1 AND prev.rn = 2;
+
+-- Resultado final del KPI
+SELECT * FROM kpi_sales_latest_yoy;
+</code>
+                      </pre>
+                      </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+    <div id="portfolioItem8" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/dashboards_2.png" alt="">
+                </div>
+                <div class="modal-body">
+                  <div class="container-powerbi">
+                    <iframe class="responsive-iframe" title="MyFirstPowerbiModel" src="https://app.powerbi.com/view?r=eyJrIjoiZDc3OTcwZGUtZjJjYi00NzVhLThhMTItZDk5MDg0MGZiNjdhIiwidCI6IjRmMWUwNDRkLTNkNzAtNDk5MC1iMjZhLWI5NWYwYzY0MmUxYSIsImMiOjR9" frameborder="0" allowFullScreen="true"></iframe>
+                </div>
+                <div class="container-powerbi">
+                <iframe class="responsive-iframe" title="Dashboard_portafoleo_web_postgresql_end_to_end" src="https://app.powerbi.com/view?r=eyJrIjoiZjZlMjg4ZWMtNmY5Yi00MGI1LTkyMzEtMjhiODc0MWZkZDc5IiwidCI6IjRmMWUwNDRkLTNkNzAtNDk5MC1iMjZhLWI5NWYwYzY0MmUxYSIsImMiOjR9" frameborder="0" allowFullScreen="true"></iframe>
+              </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+    <div id="portfolioItem9" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/data_eng.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="sparkml.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content  -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+    <div id="portfolioItem10" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/data_eng.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="pyspark_final_project.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content  -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+    <div id="portfolioItem11" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/data_eng.jpg" alt="">
+                </div>
+                <div class="modal-body">
+                  <iframe src="pythonsql.html" width="100%" height="600px" frameborder="0" loading="lazy"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn" data-i18n="modal.viewProject">View project</a>
+                </div>
+            </div><!-- /.modal-content  -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+    <div id="portfolioItem12" class="modal fade fade-scale" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a class="rectangle" data-dismiss="modal"><i class="fa fa-times"></i></a>
+                    <img class="img-res" src="assets/img/workflow.png" alt="">
+                </div>
+                <div class="modal-body">
+                    <img class="img-res" src="assets/img/agente_ingelean.jpg" alt="" width="50%" height="600px">
+                    <button class="btn open-workflow-modal" data-target-modal="workflowModalIngelean" data-i18n="modal.viewWorkflow">View workflow</button>
+
+                    <div id="workflowModalIngelean" class="modal workflow-modal">
+                      <div class="modal-content">
+                        <span class="close-workflow">&times;</span>
+                        <h2 data-i18n="modal.workflowTitle">Ingelean workflow JSON structure (sanitized)</h2>
+                        <pre>
+                        <code class="language-json" id="workCode-ingelean">
+{
+  "name": "workflow-demo-ingelean-sanitized",
+  "nodes": [
+    {
+      "id": "REDACTED",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger"
+    },
+    {
+      "id": "REDACTED",
+      "name": "Switch",
+      "type": "n8n-nodes-base.switch"
+    },
+    {
+      "id": "REDACTED",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent"
+    },
+    {
+      "id": "REDACTED",
+      "name": "Simple Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow"
+    },
+    {
+      "id": "REDACTED",
+      "name": "Qdrant Vector Store",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreQdrant"
+    },
+    {
+      "id": "REDACTED",
+      "name": "Google Gemini Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini"
+    },
+    {
+      "id": "REDACTED",
+      "name": "Send a text message",
+      "type": "n8n-nodes-base.telegram"
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [[{ "node": "Switch", "type": "main", "index": 0 }]]
+    },
+    "Switch": {
+      "main": [[{ "node": "AI Agent", "type": "main", "index": 0 }]]
+    },
+    "Simple Memory": {
+      "ai_memory": [[{ "node": "AI Agent", "type": "ai_memory", "index": 0 }]]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [[{ "node": "AI Agent", "type": "ai_languageModel", "index": 0 }]]
+    },
+    "Qdrant Vector Store": {
+      "ai_vectorStore": [[{ "node": "AI Agent", "type": "ai_vectorStore", "index": 0 }]]
+    },
+    "AI Agent": {
+      "main": [[{ "node": "Send a text message", "type": "main", "index": 0 }]]
+    }
+  },
+  "note": "Sample sanitized: no credenciales, no webhookId, no paths locales, no IDs reales."
+}
+</code>
+                        </pre>
+                      </div>
+                    </div>
+                </div>
+            </div><!-- /.modal-content  -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <!-- jQuery core js | Do not Delete -->
+    
+    <script src="assets/js/jquery.min.js"></script>
+
+    <!-- Bootstrap core js | Do not Delete -->
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- Bootstrap progressbar JS -->
+    <script src="assets/js/bootstrap-progressbar.min.js"></script>
+
+    <!-- Count To JS -->
+    <script src="assets/js/jquery.countTo.min.js"></script>
+
+    <!-- Easing JS -->
+    <script src="assets/js/jquery.easing.min.js"></script>
+
+    <!-- Shuffle JS -->
+    <script src="assets/js/jquery.shuffle.min.js"></script>
+
+    <!-- Slick Carousel JS -->
+    <script src="assets/js/slick.min.js"></script>
+
+    <!-- Touchswipe JS -->
+    <script src="assets/js/touchswipe.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
+```
