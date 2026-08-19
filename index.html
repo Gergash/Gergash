@@ -118,13 +118,71 @@
         </section>
 
         <!-- ============================================================
-             Scene 4 — Case 01: sticky flow anchor, steps light it up
-             as the reader scrolls through problem → build → result.
+             Scene 4 — Case 01 (flagship): InsightFlow / Malcom
              ============================================================ -->
-        <section class="case-x" id="work">
+        <section class="case-x case-x--flagship" id="work">
             <div class="wrap">
                 <div class="case-x__head">
-                    <p class="kicker" data-xr data-i18n="x.case1.kicker">Case 01 — Document AI</p>
+                    <p class="kicker" data-xr><span class="case-x__badge" data-i18n="x.case0.badge">Flagship</span><span data-i18n="x.case0.kicker">Case 01 — InsightFlow (Malcom)</span></p>
+                    <h2 class="case-x__title" data-xr style="--xr-i:1" data-i18n="x.case0.title">Conversational BI for Colombian businesses</h2>
+                </div>
+
+                <div class="case-x__grid">
+                    <div class="case-x__sticky" data-xr>
+                        <div class="flow-x">
+                            <div class="flow-x__node" data-i18n="cases.c0.flow1">User (Telegram / Web widget)</div>
+                            <div class="flow-x__arrow">&#9660;</div>
+                            <div class="flow-x__node" data-i18n="cases.c0.flow2">Go API — credits, billing, files</div>
+                            <div class="flow-x__arrow">&#9660;</div>
+                            <div class="flow-x__node" data-i18n="cases.c0.flow3">Python Brain — multi-agent orchestrator</div>
+                            <div class="flow-x__arrow">&#9660;</div>
+                            <div class="flow-x__node" data-i18n="cases.c0.flow4">PDF · Excel · ECharts dashboard</div>
+                            <a href="https://github.com/Gergash/Malcom" class="flow-x__repo case-repo-link" data-case="c0" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                                <span data-i18n="cases.viewRepo">View code on GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="case-x__steps">
+                        <div class="step-x" data-activate="0">
+                            <p class="step-x__n">01</p>
+                            <h3 data-i18n="x.case.s1.h">The problem</h3>
+                            <p data-i18n="x.case0.s1.p">Colombian teams sit on DIAN files, bank extracts, RIPS and inventories — but need SQL, Python or advanced Excel to get answers. The data is there; the insight isn't.</p>
+                        </div>
+                        <div class="step-x" data-activate="1,2">
+                            <p class="step-x__n">02</p>
+                            <h3 data-i18n="x.case.s2.h">The build</h3>
+                            <p data-i18n="x.case0.s2.p">Hybrid Go + Python architecture: public API with billing and rate limits, internal FastAPI brain with four specialized agents (analysis, forecast, RAG, compliance). Gemini with Ollama fallback, sandboxed Python execution, Docker Compose on VPS.</p>
+                        </div>
+                        <div class="step-x" data-activate="3">
+                            <p class="step-x__n">03</p>
+                            <h3 data-i18n="x.case.s3.h">The result</h3>
+                            <p data-i18n="x.case0.s3.p">Upload a file, ask in plain language, get PDF/Excel reports and interactive dashboards — via Telegram, embeddable web widget or API. Built for PyMEs, regulated sectors and agencies in Colombia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metrics-x">
+                    <div class="metric-x" data-xr>
+                        <strong data-count="4">4</strong>
+                        <span data-i18n="x.case0.m1.label">specialized AI agents</span>
+                    </div>
+                    <div class="metric-x" data-xr style="--xr-i:1">
+                        <strong data-i18n="x.case0.m2.value">3</strong>
+                        <span data-i18n="x.case0.m2.label">channels (Telegram · Web · API)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             Scene 5 — Case 02: Document AI
+             ============================================================ -->
+        <section class="case-x">
+            <div class="wrap">
+                <div class="case-x__head">
+                    <p class="kicker" data-xr data-i18n="x.case1.kicker">Case 02 — Document AI</p>
                     <h2 class="case-x__title" data-xr style="--xr-i:1" data-i18n="x.case1.title">OCR + semantic search (RAG)</h2>
                 </div>
 
@@ -178,12 +236,12 @@
         </section>
 
         <!-- ============================================================
-             Scene 5 — Case 02: same grammar, mirrored composition.
+             Scene 6 — Case 03: same grammar, mirrored composition.
              ============================================================ -->
         <section class="case-x case-x--flip">
             <div class="wrap">
                 <div class="case-x__head">
-                    <p class="kicker" data-xr data-i18n="x.case2.kicker">Case 02 — Support automation</p>
+                    <p class="kicker" data-xr data-i18n="x.case2.kicker">Case 03 — Support automation</p>
                     <h2 class="case-x__title" data-xr style="--xr-i:1" data-i18n="x.case2.title">n8n + Chatwoot orchestration</h2>
                 </div>
 
@@ -309,7 +367,15 @@
                 <h2 class="statement" data-xr style="--xr-i:1" data-i18n="x.work.h2">Applied builds and lab notebooks.</h2>
 
                 <div class="work-x__grid">
-                    <a href="https://github.com/Gergash/Experimentos-y-Data-Science/tree/master/n8n_projects" class="tile-x" data-xr target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/Gergash/Malcom" class="tile-x tile-x--featured" data-xr target="_blank" rel="noopener noreferrer">
+                        <div class="tile-x__img"><img src="assets/img/malcom-preview.svg" data-i18n-alt="works.malcom.title" alt="InsightFlow (Malcom)" loading="lazy"></div>
+                        <div class="tile-x__body">
+                            <h3 data-i18n="works.malcom.title">InsightFlow (Malcom)</h3>
+                            <p data-i18n="works.malcom.desc">Conversational BI · Go + Python · multi-agent</p>
+                            <span class="tile-x__open"><span data-i18n="x.work.open">Open</span><span class="arr">&#8594;</span></span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/Gergash/Experimentos-y-Data-Science/tree/master/n8n_projects" class="tile-x" data-xr style="--xr-i:1" target="_blank" rel="noopener noreferrer">
                         <div class="tile-x__img"><img src="assets/img/n8n_workflos_auto.png" data-i18n-alt="works.n8n.title" alt="AI workflows with n8n" loading="lazy"></div>
                         <div class="tile-x__body">
                             <h3 data-i18n="works.n8n.title">AI workflows with n8n</h3>
@@ -317,7 +383,7 @@
                             <span class="tile-x__open"><span data-i18n="x.work.open">Open</span><span class="arr">&#8594;</span></span>
                         </div>
                     </a>
-                    <a href="pythonsql.html" class="tile-x" data-xr style="--xr-i:1" target="_blank" rel="noopener noreferrer">
+                    <a href="pythonsql.html" class="tile-x" data-xr style="--xr-i:2" target="_blank" rel="noopener noreferrer">
                         <div class="tile-x__img"><img src="assets/img/pythonSQL.png" data-i18n-alt="works.python.title" alt="Python + PostgreSQL pipeline" loading="lazy"></div>
                         <div class="tile-x__body">
                             <h3 data-i18n="works.python.title">Python + PostgreSQL pipeline</h3>
@@ -325,7 +391,7 @@
                             <span class="tile-x__open"><span data-i18n="x.work.open">Open</span><span class="arr">&#8594;</span></span>
                         </div>
                     </a>
-                    <a href="https://app.powerbi.com/view?r=eyJrIjoiZjZlMjg4ZWMtNmY5Yi00MGI1LTkyMzEtMjhiODc0MWZkZDc5IiwidCI6IjRmMWUwNDRkLTNkNzAtNDk5MC1iMjZhLWI5NWYwYzY0MmUxYSIsImMiOjR9" class="tile-x" data-xr style="--xr-i:2" target="_blank" rel="noopener noreferrer">
+                    <a href="https://app.powerbi.com/view?r=eyJrIjoiZjZlMjg4ZWMtNmY5Yi00MGI1LTkyMzEtMjhiODc0MWZkZDc5IiwidCI6IjRmMWUwNDRkLTNkNzAtNDk5MC1iMjZhLWI5NWYwYzY0MmUxYSIsImMiOjR9" class="tile-x" data-xr style="--xr-i:3" target="_blank" rel="noopener noreferrer">
                         <div class="tile-x__img"><img src="assets/img/powerbi.png" data-i18n-alt="works.powerbi.title" alt="Power BI dashboards" loading="lazy"></div>
                         <div class="tile-x__body">
                             <h3 data-i18n="works.powerbi.title">Power BI dashboards</h3>

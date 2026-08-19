@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="InsightFlow Malcom preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect x="40" y="48" width="220" height="264" rx="16" fill="#0f1f35" stroke="#2a4568" stroke-width="1.5"/>
+  <rect x="60" y="72" width="180" height="12" rx="6" fill="#2a4568"/>
+  <rect x="60" y="96" width="140" height="8" rx="4" fill="#1e3550"/>
+  <rect x="60" y="116" width="160" height="8" rx="4" fill="#1e3550"/>
+  <rect x="60" y="150" width="180" height="72" rx="10" fill="#12243a" stroke="#2a4568"/>
+  <path d="M70 210 L95 175 L120 188 L145 160 L170 192 L210 168" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="290" y="72" width="310" height="48" rx="12" fill="#12243a" stroke="#2a4568"/>
+  <text x="305" y="102" fill="#94a3b8" font-family="Consolas, monospace" font-size="14">Usuario : Telegram / Widget</text>
+  <rect x="290" y="132" width="310" height="48" rx="12" fill="#12243a" stroke="#2a4568"/>
+  <text x="305" y="162" fill="#94a3b8" font-family="Consolas, monospace" font-size="14">API Go · billing · archivos</text>
+  <rect x="290" y="192" width="310" height="48" rx="12" fill="#12243a" stroke="#2a4568"/>
+  <text x="305" y="222" fill="#94a3b8" font-family="Consolas, monospace" font-size="14">Brain Python · 4 agentes</text>
+  <rect x="290" y="252" width="310" height="48" rx="12" fill="#0d2138" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="305" y="282" fill="#e2e8f0" font-family="Consolas, monospace" font-size="14" font-weight="700">PDF · Excel · ECharts</text>
+  <text x="40" y="332" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="28" font-weight="700">InsightFlow</text>
+  <text x="220" y="332" fill="#64748b" font-family="Inter, sans-serif" font-size="18">/ Malcom</text>
+</svg>

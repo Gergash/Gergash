@@ -318,6 +318,23 @@ section[id] { scroll-margin-top: var(--nav-h); }
    Scenes 4/5 — Cases: sticky visual anchor, steps drive the flow on scroll
    -------------------------------------------------------------------------- */
 .case-x { padding: 12svh 0 6svh; }
+.case-x--flagship .flow-x {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.case-x__badge {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  vertical-align: middle;
+}
 .case-x__head { margin-bottom: 8vh; }
 .case-x__title {
   font-size: clamp(28px, 3.6vw, 48px);
@@ -485,6 +502,13 @@ section[id] { scroll-margin-top: var(--nav-h); }
   display: block;
 }
 .tile-x:hover { transform: translateY(-6px); border-color: rgba(74, 176, 67, 0.5); }
+.tile-x--featured {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  grid-column: 1 / -1;
+}
+@media (min-width: 900px) {
+  .tile-x--featured { grid-column: span 1; }
+}
 .tile-x__img { height: 210px; overflow: hidden; }
 .tile-x__img img {
   width: 100%;

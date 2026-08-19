@@ -5,6 +5,7 @@ var SITE_CONFIG = {
   cvUrl: 'assets/img/CV_GeronimoSaldana_DataEngineer.pdf',
   email: 'gerosaldana2004@gmail.com',
   caseRepos: {
+    c0: 'https://github.com/Gergash/Malcom',
     c1: 'https://github.com/Gergash/Experimentos-y-Data-Science/tree/master/n8n_projects',
     c2: 'https://github.com/Gergash/Experimentos-y-Data-Science/blob/master/n8n_projects/WhatsApp%20Bot%20Power%20Ups%20SAS%20-%20Chatwoot%20Integration%205.json'
   }
@@ -40,8 +41,10 @@ var SITE_CONFIG = {
     document.querySelectorAll('.cta-cv').forEach(function (el) {
       el.href = SITE_CONFIG.cvUrl;
     });
+    var c0 = document.querySelector('.case-repo-link[data-case="c0"]');
     var c1 = document.querySelector('.case-repo-link[data-case="c1"]');
     var c2 = document.querySelector('.case-repo-link[data-case="c2"]');
+    if (c0) c0.href = SITE_CONFIG.caseRepos.c0;
     if (c1) c1.href = SITE_CONFIG.caseRepos.c1;
     if (c2) c2.href = SITE_CONFIG.caseRepos.c2;
   }
