@@ -7,7 +7,7 @@ compatibility_date = "2025-05-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "gergash-honeypot"
-database_id = "REEMPLAZA-CON-TU-DATABASE-ID"
+database_id = "d64b714b-f361-49a8-adca-8e77812de4dd"
 
 [vars]
 SERVICE_NAME = "gergash-honeypot"

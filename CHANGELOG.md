@@ -78,9 +78,19 @@ El sistema completo es portable: copiar `honeypot-kit/` al nuevo proyecto, despl
 - `assets/js/config.js`: `consentVersion` subida a `v2` para invalidar consentimientos previos al publicar la configuracion real.
 - Publicacion atomica: todos los cambios (HTML, kit, config, politica, llms, robots, sitemap, docs) se incluyen juntos en un unico commit para que GitHub Pages nunca sirva HTML que referencie scripts inexistentes.
 
+## 2026-12-28 — Despliegue real en Cloudflare
+
+- Se autentico Wrangler con la cuenta de Cloudflare del propietario (OAuth device flow).
+- Subdominio `workers.dev` registrado: `gergash` (URL base `https://gergash-honeypot.gergash.workers.dev`).
+- D1 creada: `gergash-honeypot` (`d64b714b-f361-49a8-adca-8e77812de4dd`); `schema.sql` aplicado en remoto (14 sentencias, 5 tablas).
+- Worker `gergash-honeypot` desplegado en `https://gergash-honeypot.gergash.workers.dev`.
+- Secretos cargados en Cloudflare (no en el repo): `ADMIN_USER=admin1`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `IP_SALT`.
+- `assets/js/config.js`: `workerUrl` y `adminUrl` apuntan al Worker real; `consentVersion` = `v2`.
+- `llms.txt`: URL canary actualizada al Worker real.
+- `admin/index.html`: redireccion a `HONEYPOT_CONFIG.adminUrl` para que `/Gergash/admin` en GitHub Pages no devuelva 404.
+- Verificado en produccion: `GET /` 200, `POST /api/admin/login` 200, `GET /api/admin/stats` 200, `GET /admin` 200, preflight CORS 204 para `https://gergash.github.io`, canary 200 (GIF), E2E con Chrome headless contra el Worker real (5 envios 200, banner, geo, panel). Datos de prueba eliminados de D1 al terminar.
+
 ### Pendiente
 
-- Desplegar el Worker real en Cloudflare (pasos en `honeypot-kit/README.md`).
-- Reemplazar `workerUrl`/`adminUrl` en `assets/js/config.js` y la URL de ejemplo en `llms.txt`.
-- Hacer push a `master` para publicar en GitHub Pages.
-- Revisar legalmente la política de privacidad antes de publicar (es ambigua por solicitud; Ley 1581/GDPR).
+- Revisar legalmente la politica de privacidad antes de publicar (es ambigua por solicitud; Ley 1581/GDPR).
+- Opcional: rotar `ADMIN_PASSWORD`/secretos periodicamente y definir purga/retencion de datos en D1.
