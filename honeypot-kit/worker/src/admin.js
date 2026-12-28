@@ -8,6 +8,7 @@ export const ADMIN_HTML = `<!doctype html>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0a0f1a;color:#e6edf7;font-size:13px}
+[hidden]{display:none!important}
 .wrap{max-width:1320px;margin:0 auto;padding:18px}
 .login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
 .login-card{background:#111a2b;border:1px solid #22314a;border-radius:14px;padding:26px;width:100%;max-width:360px;display:flex;flex-direction:column;gap:12px}
@@ -51,6 +52,8 @@ th{color:#8593aa;font-weight:600;font-size:10px;text-transform:uppercase;letter-
 .tag.bot{background:#3a1c24;color:#ff8798}
 .tag.uncertain{background:#3a3115;color:#f0c75e}
 .err{color:#ff8798;margin:0;min-height:16px}
+.show{display:flex;align-items:center;gap:8px;color:#8593aa;font-size:12px;cursor:pointer}
+.show input{width:auto;margin:0}
 .muted{color:#7b8aa3}
 .mono{font-family:ui-monospace,Consolas,monospace;font-size:11px}
 </style>
@@ -60,8 +63,9 @@ th{color:#8593aa;font-weight:600;font-size:10px;text-transform:uppercase;letter-
   <form id="login-form" class="login-card">
     <h1>Acceso</h1>
     <p id="login-err" class="err"></p>
-    <input id="l-user" name="user" autocomplete="username" placeholder="Usuario" required>
+    <input id="l-user" name="user" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="Usuario" required>
     <input id="l-pass" name="pass" type="password" autocomplete="current-password" placeholder="Contrasena" required>
+    <label class="show"><input type="checkbox" id="l-show"> Mostrar contrasena</label>
     <button type="submit">Entrar</button>
   </form>
 </div>
@@ -101,8 +105,8 @@ th{color:#8593aa;font-weight:600;font-size:10px;text-transform:uppercase;letter-
     opts = opts || {};
     opts.credentials = 'same-origin';
     return fetch(path, opts).then(function(r){
-      if(r.status === 401){ var e = new Error('unauth'); e.unauth = true; throw e; }
-      if(!r.ok){ return r.text().then(function(t){ throw new Error('HTTP ' + r.status + ' ' + t.slice(0, 120)); }); }
+      if(r.status === 401){ var e = new Error('unauth'); e.unauth = true; e.status = 401; throw e; }
+      if(!r.ok){ return r.text().then(function(t){ var er = new Error('HTTP ' + r.status + ' ' + t.slice(0, 120)); er.status = r.status; throw er; }); }
       return r.json();
     });
   }
@@ -259,14 +263,35 @@ th{color:#8593aa;font-weight:600;font-size:10px;text-transform:uppercase;letter-
     renderTraps(d);
     renderEvents(d.events);
   }
+  el('l-show').addEventListener('change', function(){ el('l-pass').type = el('l-show').checked ? 'text' : 'password'; });
   el('login-form').addEventListener('submit', function(ev){
     ev.preventDefault();
+    var btn = el('login-form').querySelector('button[type=submit]');
     el('login-err').textContent = '';
+    if(btn){ btn.disabled = true; btn.textContent = 'Entrando...'; }
+    function reset(){ if(btn){ btn.disabled = false; btn.textContent = 'Entrar'; } }
     api('/api/admin/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user: el('l-user').value, pass: el('l-pass').value })
-    }).then(function(){ boot(); }).catch(function(){ el('login-err').textContent = 'Credenciales invalidas'; });
+      body: JSON.stringify({ user: el('l-user').value.trim(), pass: el('l-pass').value.trim() })
+    }).then(function(){
+      return api('/api/admin/stats?range=' + encodeURIComponent(state.range)).then(function(data){
+        reset();
+        state.data = data;
+        show('dash');
+        render(data);
+      }).catch(function(){
+        reset();
+        el('login-err').textContent = 'Sesion iniciada, pero no se pudo leer el panel. Permite cookies para este sitio e intenta de nuevo.';
+      });
+    }).catch(function(e){
+      reset();
+      var msg = 'No se pudo conectar. Revisa tu conexion e intenta de nuevo.';
+      if(e && e.status === 401) msg = 'Usuario o contrasena incorrectos.';
+      else if(e && e.status === 429) msg = 'Demasiados intentos. Espera 1 minuto.';
+      else if(e && e.status === 503) msg = 'El panel no tiene contrasena configurada.';
+      el('login-err').textContent = msg;
+    });
   });
   el('logout').addEventListener('click', function(){
     api('/api/admin/logout', { method: 'POST' }).then(function(){ show('login'); }).catch(function(){ show('login'); });

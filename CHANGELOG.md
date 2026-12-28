@@ -90,7 +90,14 @@ El sistema completo es portable: copiar `honeypot-kit/` al nuevo proyecto, despl
 - `admin/index.html`: redireccion a `HONEYPOT_CONFIG.adminUrl` para que `/Gergash/admin` en GitHub Pages no devuelva 404.
 - Verificado en produccion: `GET /` 200, `POST /api/admin/login` 200, `GET /api/admin/stats` 200, `GET /admin` 200, preflight CORS 204 para `https://gergash.github.io`, canary 200 (GIF), E2E con Chrome headless contra el Worker real (5 envios 200, banner, geo, panel). Datos de prueba eliminados de D1 al terminar.
 
-### Pendiente
+### Pendiente (histórico)
 
 - Revisar legalmente la politica de privacidad antes de publicar (es ambigua por solicitud; Ley 1581/GDPR).
 - Opcional: rotar `ADMIN_PASSWORD`/secretos periodicamente y definir purga/retencion de datos en D1.
+
+## 2026-12-28 — Fix login del panel de administrador
+
+- Causa: `.login{display:flex}` en `admin.js` sobreescribia el atributo `hidden`; tras un login correcto el formulario seguia visible sobre el panel y parecia que el boton "Entrar" no hacia nada.
+- Fix: regla `[hidden]{display:none!important}` en el CSS del panel.
+- Mejoras de login: estado "Entrando...", mensajes especificos (credenciales incorrectas, rate limit, sin configurar, error de red), `trim` de usuario/contrasena y casilla "Mostrar contrasena".
+- Worker redesplegado y verificado en vivo con Playwright: credenciales incorrectas muestran error; credenciales correctas ocultan el login y muestran el panel.
