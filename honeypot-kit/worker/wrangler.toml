@@ -1,0 +1,20 @@
+# Configuracion desplegada para el portafolio Gergash.
+# Para otro sitio, parte de wrangler.toml.example.
+name = "gergash-honeypot"
+main = "src/index.js"
+compatibility_date = "2025-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gergash-honeypot"
+database_id = "REEMPLAZA-CON-TU-DATABASE-ID"
+
+[vars]
+SERVICE_NAME = "gergash-honeypot"
+ALLOWED_ORIGINS = "https://gergash.github.io"
+
+# Secretos (configurar antes de desplegar):
+#   npx wrangler secret put ADMIN_USER
+#   npx wrangler secret put ADMIN_PASSWORD
+#   npx wrangler secret put SESSION_SECRET
+#   (opcional) npx wrangler secret put IP_SALT

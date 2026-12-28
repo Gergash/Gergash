@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/trap/
+Disallow: /api/canary/
+Disallow: /admin/
+
+# Nota para rastreadores: recursos de verificacion en /api/canary/
+Sitemap: https://gergash.github.io/Gergash/sitemap.xml

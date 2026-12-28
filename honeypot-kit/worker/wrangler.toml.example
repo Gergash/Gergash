@@ -1,0 +1,26 @@
+# Plantilla para exportar el honeypot a cualquier aplicacion web.
+# Copia este archivo como wrangler.toml y completa los valores.
+name = "mi-honeypot"
+main = "src/index.js"
+compatibility_date = "2025-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mi-honeypot-db"
+database_id = "REEMPLAZA-CON-TU-DATABASE-ID"
+
+[vars]
+# Nombre que responde GET /
+SERVICE_NAME = "mi-honeypot"
+# Origenes permitidos para POST /api/collect (separados por coma).
+# Usa "*" solo si aceptas cualquier origen; en produccion lista tu dominio.
+ALLOWED_ORIGINS = "https://tu-dominio.com"
+# Opcional: nombre del panel y cookie. Por defecto: admin / hp_admin.
+# ADMIN_USER y ADMIN_PASSWORD van como secretos, no aqui.
+
+# Secretos obligatorios:
+#   npx wrangler secret put ADMIN_USER
+#   npx wrangler secret put ADMIN_PASSWORD
+#   npx wrangler secret put SESSION_SECRET
+# Opcional:
+#   npx wrangler secret put IP_SALT
